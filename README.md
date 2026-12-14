@@ -101,7 +101,7 @@ flowchart LR
 - `download_dataset.py`: a standalone downloader. Its only third-party dependency is `requests`.
 - `generate_heatmap.py`: direct TypeSafe HTTP integration, persistent SQLite cache, geographic aggregation, HTML maps and PNGs.
 - `requirements.txt`: application dependencies.
-- `tests/test_pipeline.py`: 32 offline tests. All test records and model responses are explicitly synthetic.
+- `tests/test_pipeline.py`: 28 offline tests. All test records and model responses are explicitly synthetic.
 - `test_results.txt` and `TESTING.md`: test results and remaining live-validation limitations.
 - `tested_versions.txt`: exact versions used for the offline tests.
 
