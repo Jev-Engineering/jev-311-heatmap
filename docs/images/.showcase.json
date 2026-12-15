@@ -1,0 +1,143 @@
+{
+ "config_sha256": "2e037177d2e93c7b51a4f3230e5750a29284bde1dc2c6c7fcfaf88fb960e6ee7",
+ "evidence": {
+  "config_sha256": "2e037177d2e93c7b51a4f3230e5750a29284bde1dc2c6c7fcfaf88fb960e6ee7",
+  "inputs": {
+   "description": "Fork of CompleteTech-LLC-AI-Research/jev-311-heatmap with Jev Engineering changes.",
+   "icon_sha256": "6815b15d8d2f2a58c8d6cacd1d37e65ffb81a957729abe4f29f0082e0c3186da",
+   "language": "HTML",
+   "license": null,
+   "override_sha256": "6f19bbc74849eea65300ff232d724052f3ac9963accb790d3fca2c8e20999839",
+   "owner": "Jev-Engineering",
+   "repo": "jev-311-heatmap",
+   "topics": [
+    "fork",
+    "python"
+   ],
+   "type": "fork",
+   "visibility": "public"
+  },
+  "missing": [
+   "digest:docs/images/card.svg",
+   "exemption:docs/images/card.svg",
+   "file:docs/images/card.svg",
+   "generation:docs/images/card.svg"
+  ],
+  "outputs": {
+   "README.md": {
+    "sha256": "c368e4322558d7e179624ed7b1e4aa528b4ed9fe0c0d593351ed3e204c196a98"
+   },
+   "docs/images/banner.png": {
+    "sha256": "203d2774f9430b781dc102c3fdf9746c6601356e29e67adfcc23669afd2dc210"
+   },
+   "results/2026-09-01/composite.png": {
+    "sha256": "dadc6483320b761c7640fcecca0f39d45563a799f39b75c72440fb146af2d827"
+   },
+   "results/2026-09-01/raw_count.png": {
+    "sha256": "74175cc6877ee1e7c27ed0df4857908f0d0cf12830312d1f5c394e6626c0b5fc"
+   },
+   "results/2026-09-01/severity_mean.png": {
+    "sha256": "65e739aac1cc851e6698768675e3d5749edcbcfdef62e791246c8ec7056a67f5"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "c56560c41c29285bd4eaa81c6e5959c4ffa702b04c702ecc2b626c14fa553595",
+ "inputs": {
+  "description": "Fork of CompleteTech-LLC-AI-Research/jev-311-heatmap with Jev Engineering changes.",
+  "icon_sha256": "6815b15d8d2f2a58c8d6cacd1d37e65ffb81a957729abe4f29f0082e0c3186da",
+  "language": "HTML",
+  "license": null,
+  "override_sha256": "6f19bbc74849eea65300ff232d724052f3ac9963accb790d3fca2c8e20999839",
+  "owner": "Jev-Engineering",
+  "repo": "jev-311-heatmap",
+  "topics": [
+   "fork",
+   "python"
+  ],
+  "type": "fork",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 110539,
+   "chips": [
+    {
+     "box": [
+      520,
+      241.6,
+      64.1,
+      38
+     ],
+     "kind": "key",
+     "source": "override",
+     "text": "Jev"
+    },
+    {
+     "box": [
+      596.1,
+      241.6,
+      70.8,
+      38
+     ],
+     "kind": "attr",
+     "source": "override",
+     "text": "Fork"
+    },
+    {
+     "box": [
+      679.0,
+      241.6,
+      96.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "override",
+     "text": "Python"
+    }
+   ],
+   "fingerprint": "c56560c41c29285bd4eaa81c6e5959c4ffa702b04c702ecc2b626c14fa553595",
+   "icon_source": "repo",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1412327625,
+   "scale": 2,
+   "sha256": "203d2774f9430b781dc102c3fdf9746c6601356e29e67adfcc23669afd2dc210"
+  },
+  "card.svg": {
+   "exempt": "exempt:no-card",
+   "fingerprint": "ae18227e53944a5ab41de34efcd666b49f8eb344b70ebaf68a973e1beaa8c75d",
+   "repository_id": 1412327625
+  }
+ },
+ "provenance": {
+  "fingerprint": "c56560c41c29285bd4eaa81c6e5959c4ffa702b04c702ecc2b626c14fa553595",
+  "first_run_at": "2026-12-15T11:09:33Z",
+  "last_changed_at": "2026-12-15T11:09:33Z",
+  "last_run_at": "2026-12-15T11:09:33Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "docs/images/banner.png",
+   "results/2026-09-01/composite.png",
+   "results/2026-09-01/raw_count.png",
+   "results/2026-09-01/severity_mean.png"
+  ],
+  "target": {
+   "id": "Jev-Engineering/jev-311-heatmap",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}

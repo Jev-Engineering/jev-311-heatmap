@@ -1,3 +1,12 @@
+<!-- showcase:banner:start -->
+<p align="center">
+  <img src="docs/images/banner.png" alt="jev-311-heatmap by Jev Engineering" width="100%">
+</p>
+<!-- showcase:banner:end -->
+
+> [!NOTE]
+> **Fork of [CompleteTech-LLC-AI-Research/jev-311-heatmap](https://github.com/CompleteTech-LLC-AI-Research/jev-311-heatmap)** with Jev Engineering changes. Our changes: [compare with upstream](https://github.com/Jev-Engineering/jev-311-heatmap/compare/CompleteTech-LLC-AI-Research:main...main). The upstream README follows unchanged; the upstream license applies.
+
 <div align="center">
 
 # NYC 311 · JEV Heatmaps
@@ -369,3 +378,21 @@ Documentation checked September 19, 2026:
 - Socrata ordered pagination: https://dev.socrata.com/docs/queries/order.html
 - Socrata floating timestamps: https://dev.socrata.com/docs/datatypes/floating_timestamp.html
 - Folium GeoJSON: https://python-visualization.github.io/folium/latest/user_guide/geojson/geojson.html
+
+<!-- showcase:credit:start -->
+<!-- generated-by: github-showcase-skill v=1.0.0 std=ct-std-v1 -->
+<p align="center"><sub>README styled with <a href="https://github.com/CompleteTech-Skills/github-showcase-skill">github-showcase-skill</a> by CompleteTech LLC · <a href="https://github.com/CompleteTech-Skills/github-showcase-skill#quick-start">Get the skill</a></sub></p>
+<!-- showcase:credit:end -->
+
+<!-- showcase:footer:start -->
+<p align="center">
+  <a href="https://www.complete.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo-dark.png">
+      <img src="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo.png" alt="CompleteTech LLC" width="200">
+    </picture>
+  </a>
+  <br>
+  Built by <a href="https://www.complete.tech">CompleteTech LLC</a> · Innovation at Every Integration
+</p>
+<!-- showcase:footer:end -->
