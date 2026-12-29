@@ -1,11 +1,11 @@
 <!-- showcase:banner:start -->
 <p align="center">
-  <img src="docs/images/banner.png" alt="jev-311-heatmap by CompleteTech LLC" width="100%">
+  <img src="docs/images/banner.png" alt="jev-311-heatmap by Jev Engineering" width="100%">
 </p>
 <!-- showcase:banner:end -->
 
 <!-- showcase:nav:start -->
-**CompleteTech AI Research** · [All repositories](https://github.com/CompleteTech-LLC-AI-Research) · [Contributing](https://github.com/CompleteTech-LLC-AI-Research/.github/blob/main/CONTRIBUTING.md) · [Security](https://github.com/CompleteTech-LLC-AI-Research/.github/blob/main/SECURITY.md)
+**Jev Engineering** · [All repositories](https://github.com/Jev-Engineering) · [Contributing](https://github.com/Jev-Engineering/.github/blob/main/CONTRIBUTING.md) · [Security](https://github.com/Jev-Engineering/.github/blob/main/SECURITY.md)
 <!-- showcase:nav:end -->
 
 <div align="center">
